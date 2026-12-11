@@ -1,0 +1,15 @@
+GAI-025 SECURITY POLICY Q&A - START HERE
+
+1. Open this folder in Visual Studio Code.
+2. In VS Code, choose Terminal > New Terminal.
+3. Run: python -m pip install -r requirements.txt
+4. Run: python -m streamlit run app.py
+5. To run the five tests, run: python -m pytest -v
+
+IMPORTANT:
+The main app.py file is directly in THIS folder.
+Do not look for an app subfolder. There is no app subfolder.
+The policy file is inside data, and the test file is inside tests.
+
+This is an educational prototype using a local keyword-based mock generator,
+not a real generative AI model or paid API.

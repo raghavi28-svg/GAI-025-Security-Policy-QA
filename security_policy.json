@@ -1,0 +1,66 @@
+{
+  "company": "ABC Technologies",
+  "document_title": "ABC Technologies Security Policy",
+  "version": "1.0",
+  "policies": [
+    {
+      "section": "1.1",
+      "title": "Password security",
+      "keywords": [
+        "password",
+        "passphrase",
+        "credential",
+        "login"
+      ],
+      "answer": "Employees must use a strong, unique password for company accounts and must not share their passwords with anyone."
+    },
+    {
+      "section": "1.2",
+      "title": "Multi-factor authentication",
+      "keywords": [
+        "two-factor",
+        "two factor",
+        "mfa",
+        "authentication",
+        "verification"
+      ],
+      "answer": "Employees must enable multi-factor authentication wherever it is provided for company accounts."
+    },
+    {
+      "section": "2.1",
+      "title": "Confidential information",
+      "keywords": [
+        "confidential",
+        "data",
+        "public",
+        "share",
+        "information"
+      ],
+      "answer": "Company confidential information must only be shared with authorized people through approved company channels. It must not be posted publicly."
+    },
+    {
+      "section": "3.1",
+      "title": "Authorized access",
+      "keywords": [
+        "access",
+        "permission",
+        "authorized",
+        "account",
+        "system"
+      ],
+      "answer": "Only authorized employees may access company systems. Employees must not share accounts or attempt to bypass access controls."
+    },
+    {
+      "section": "4.2",
+      "title": "Lost or stolen devices",
+      "keywords": [
+        "lost",
+        "stolen",
+        "laptop",
+        "device",
+        "phone"
+      ],
+      "answer": "Employees must report a lost or stolen company device to the IT department immediately and follow the incident reporting procedure."
+    }
+  ]
+}
